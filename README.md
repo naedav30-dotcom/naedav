@@ -4,7 +4,7 @@
 
   - [ Studyflow App ](https://github.com/joshmadakor1/Algorithms-Practice)
   - [ Phishing Investgations ](https://github.com/joshmadakor1/Algorithms-Practice)
-  -  [ Cybersecuity Investgations ](https://github.com/joshmadakor1/Algorithms-Practice)
+  -  [ Cybersecuity Investgations ](https://github.com/naedav30-dotcom/Cybersecurity-Investigation-Portfolio/blob/main/README.md?plain=1)
 
 
 <h2>Study Projects</h2>
