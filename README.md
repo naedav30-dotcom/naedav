@@ -2,9 +2,9 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-  - [Active Directory Home Lab ](https://github.com/joshmadakor1/Algorithms-Practice)
   - [ Studyflow App ](https://github.com/joshmadakor1/Algorithms-Practice)
   - [ Phishing Investgations ](https://github.com/joshmadakor1/Algorithms-Practice)
+  -  [ Cybersecuity Investgations ](https://github.com/joshmadakor1/Algorithms-Practice)
 
 
 <h2>Study Projects</h2>
