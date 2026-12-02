@@ -2,8 +2,8 @@
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-  - [ Studyflow App ](https://github.com/naedav30-dotcom/StudyFlow-App).
-  - [ Phishing Investgations ](https://github.com/naedav30-dotcom/Phishing-Investigations).
+  - [ Studyflow App ](https://github.com/naedav30-dotcom/StudyFlow-App)
+  - [ Phishing Investgations ](https://github.com/naedav30-dotcom/Phishing-Investigations)
   -  [ Cybersecuity Investgations ](https://github.com/naedav30-dotcom/Cybersecurity-Investigation-Portfolio/blob/main/README.md?plain=1)
 
 
