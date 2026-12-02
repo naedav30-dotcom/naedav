@@ -1,4 +1,4 @@
-<h1>Hi, I'm passia  <br/><a href="https://github.com/joshmadakor1"> Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/passiadavis/">Perpetual learner</a>
+<h1>Hi, I'm passia  <br/><a href="https://github.com/joshmadakor1"> Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/passiadavis/">Perpetual Learner</a>
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
